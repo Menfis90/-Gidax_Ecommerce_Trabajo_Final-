@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GIDAX - Tienda online de tecnología, computación y gaming.">
+    <title>GIDAX | Tecnología y Gaming</title>
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+
+    <!-- Encabezado principal -->
+    <header class="header">
+        <div class="container header-content">
+
+            <a href="#" class="logo">GIDAX</a>
+
+            <div class="search-container">
+                <input
+                    type="search"
+                    id="search-input"
+                    placeholder="Buscar productos..."
+                    aria-label="Buscar productos"
+                >
+            </div>
+
+            <button type="button" id="cart-button" class="cart-button">
+                Mi carrito
+                <span id="cart-counter">0</span>
+            </button>
+
+        </div>
+    </header>
+
+    <!-- Navegación por categorías -->
+    <nav class="navigation">
+        <div class="container">
+            <select id="category-filter" aria-label="Filtrar por categoría">
+                <option value="todos">Todas las categorías</option>
+                <option value="Procesadores">Procesadores</option>
+                <option value="Placas de video">Placas de video</option>
+                <option value="Memorias RAM">Memorias RAM</option>
+                <option value="Almacenamiento">Almacenamiento</option>
+                <option value="Teclados">Teclados</option>
+                <option value="Mouse">Mouse</option>
+                <option value="Auriculares">Auriculares</option>
+            </select>
+        </div>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main>
+
+        <!-- Presentación de la tienda -->
+        <section class="hero container">
+            <h1>Potenciá tu experiencia tecnológica</h1>
+            <p>Encontrá los mejores componentes y periféricos para tu setup.</p>
+        </section>
+
+        <!-- Catálogo de productos -->
+        <section class="catalog container">
+            <h2>Nuestros productos</h2>
+
+            <div id="products-container" class="products-grid">
+                <!-- Los productos se cargarán dinámicamente con JavaScript -->
+            </div>
+
+            <p id="no-products-message" hidden>
+                No se encontraron productos.
+            </p>
+        </section>
+
+        <!-- Carrito de compras -->
+        <section id="cart-section" class="cart-section container" hidden>
+
+            <h2>Mi carrito</h2>
+
+            <div id="cart-items">
+                <!-- Los productos del carrito se mostrarán aquí -->
+            </div>
+
+            <div class="cart-summary">
+                <p>Subtotal: <span id="cart-subtotal">$0</span></p>
+                <h3>Total: <span id="cart-total">$0</span></h3>
+            </div>
+
+            <div class="cart-actions">
+                <button type="button" id="clear-cart-button">
+                    Vaciar carrito
+                </button>
+
+                <button type="button" id="checkout-button">
+                    Finalizar compra
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 GIDAX - Tecnología y Gaming.</p>
+        </div>
+    </footer>
+
+    <!-- Librería de notificaciones -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- JavaScript principal -->
+    <script type="module" src="js/main.js"></script>
+
+</body>
+</html>

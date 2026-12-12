@@ -1,0 +1,144 @@
+
+[
+    {
+        "id": 1,
+        "nombre": "AMD Ryzen 5 5600",
+        "categoria": "Procesadores",
+        "marca": "AMD",
+        "precio": 185000,
+        "imagen": "assets/img/productos/ryzen-5-5600.webp",
+        "descripcion": "Procesador de 6 núcleos y 12 hilos.",
+        "stock": 8
+    },
+    {
+        "id": 2,
+        "nombre": "Intel Core i5 12400F",
+        "categoria": "Procesadores",
+        "marca": "Intel",
+        "precio": 210000,
+        "imagen": "assets/img/productos/intel-i5-12400f.webp",
+        "descripcion": "Procesador de 6 núcleos y 12 hilos.",
+        "stock": 6
+    },
+    {
+        "id": 3,
+        "nombre": "NVIDIA RTX 4060 8GB",
+        "categoria": "Placas de video",
+        "marca": "NVIDIA",
+        "precio": 520000,
+        "imagen": "assets/img/productos/rtx-4060.webp",
+        "descripcion": "Placa de video con 8GB de memoria GDDR6.",
+        "stock": 5
+    },
+    {
+        "id": 4,
+        "nombre": "AMD Radeon RX 7600 8GB",
+        "categoria": "Placas de video",
+        "marca": "AMD",
+        "precio": 480000,
+        "imagen": "assets/img/productos/rx-7600.webp",
+        "descripcion": "Placa de video de 8GB para gaming.",
+        "stock": 4
+    },
+    {
+        "id": 5,
+        "nombre": "Kingston Fury Beast 16GB",
+        "categoria": "Memorias RAM",
+        "marca": "Kingston",
+        "precio": 75000,
+        "imagen": "assets/img/productos/kingston-fury-16gb.webp",
+        "descripcion": "Memoria RAM DDR4 de 16GB.",
+        "stock": 12
+    },
+    {
+        "id": 6,
+        "nombre": "Corsair Vengeance 32GB",
+        "categoria": "Memorias RAM",
+        "marca": "Corsair",
+        "precio": 145000,
+        "imagen": "assets/img/productos/corsair-vengeance-32gb.webp",
+        "descripcion": "Kit de memoria RAM DDR4 de 32GB.",
+        "stock": 7
+    },
+    {
+        "id": 7,
+        "nombre": "Kingston NV2 1TB",
+        "categoria": "Almacenamiento",
+        "marca": "Kingston",
+        "precio": 95000,
+        "imagen": "assets/img/productos/kingston-nv2-1tb.webp",
+        "descripcion": "Disco SSD NVMe de 1TB.",
+        "stock": 10
+    },
+    {
+        "id": 8,
+        "nombre": "Samsung 990 EVO 1TB",
+        "categoria": "Almacenamiento",
+        "marca": "Samsung",
+        "precio": 135000,
+        "imagen": "assets/img/productos/samsung-990-evo.webp",
+        "descripcion": "Disco SSD NVMe de 1TB.",
+        "stock": 6
+    },
+    {
+        "id": 9,
+        "nombre": "Redragon Kumara K552",
+        "categoria": "Teclados",
+        "marca": "Redragon",
+        "precio": 65000,
+        "imagen": "assets/img/productos/redragon-kumara.webp",
+        "descripcion": "Teclado mecánico compacto retroiluminado.",
+        "stock": 9
+    },
+    {
+        "id": 10,
+        "nombre": "Logitech G213 Prodigy",
+        "categoria": "Teclados",
+        "marca": "Logitech",
+        "precio": 85000,
+        "imagen": "assets/img/productos/logitech-g213.webp",
+        "descripcion": "Teclado gamer con iluminación RGB.",
+        "stock": 5
+    },
+    {
+        "id": 11,
+        "nombre": "Logitech G502 Hero",
+        "categoria": "Mouse",
+        "marca": "Logitech",
+        "precio": 72000,
+        "imagen": "assets/img/productos/logitech-g502.webp",
+        "descripcion": "Mouse gamer con sensor de alta precisión.",
+        "stock": 8
+    },
+    {
+        "id": 12,
+        "nombre": "Razer DeathAdder Essential",
+        "categoria": "Mouse",
+        "marca": "Razer",
+        "precio": 58000,
+        "imagen": "assets/img/productos/razer-deathadder.webp",
+        "descripcion": "Mouse ergonómico para gaming.",
+        "stock": 7
+    },
+    {
+        "id": 13,
+        "nombre": "HyperX Cloud Stinger 2",
+        "categoria": "Auriculares",
+        "marca": "HyperX",
+        "precio": 110000,
+        "imagen": "assets/img/productos/hyperx-stinger.webp",
+        "descripcion": "Auriculares gamer con micrófono integrado.",
+        "stock": 5
+    },
+    {
+        "id": 14,
+        "nombre": "Logitech G435 Lightspeed",
+        "categoria": "Auriculares",
+        "marca": "Logitech",
+        "precio": 125000,
+        "imagen": "assets/img/productos/logitech-g435.webp",
+        "descripcion": "Auriculares inalámbricos ligeros.",
+        "stock": 4
+    }
+]
+
