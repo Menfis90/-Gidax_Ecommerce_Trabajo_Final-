@@ -1,6 +1,6 @@
 GIDAX | Tienda de Tecnología y Gaming
 
-GIDAX es un simulador de comercio electrónico desarrollado como trabajo final del curso de Desarrollo Web. El proyecto consiste en una tienda online de productos tecnológicos y periféricos orientados al mundo del gaming.
+GIDAX es un simulador de comercio electrónico desarrollado como trabajo final del curso de Javascript. El proyecto consiste en una tienda online de productos tecnológicos y periféricos orientados al mundo del gaming.
 
 Funcionalidades
 
